@@ -16,10 +16,10 @@ jobs:
         uses: actions/checkout@v3
         with:
           fetch-depth: 0
-      - name: Set up Python 3.9
+      - name: Set up Python 3.16
         uses: actions/setup-python@v4
         with:
-          python-version: 3.9
+          python-version: 3.16
       - name: Stamp Git tag and version
         run: |
           V=$(git describe --tags | tr -d 'v' | tr '-' '.' | cut -d'.' -f 1-4)
