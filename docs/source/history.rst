@@ -6,15 +6,21 @@ Changelog
 Latest (unreleased)
 -------------------
 
-Misc:
-    * Add optional ``wait`` parameter on :func:`reset`.
+No changes
 
 
 V1.8
 --------
 
-V1.8.4 (last release)
+V1.8.5 (last release)
 ~~~~~~~~~~~~~~~~~~~~~~~~
+
+Misc:
+    * Add optional ``wait`` parameter on :func:`reset`.
+
+
+V1.8.4
+~~~~~~
 
 Improvements for multiple devices:
     * Add ``scan_serial`` parameter to :class:`EasyMCP2221.Device` to prevent
